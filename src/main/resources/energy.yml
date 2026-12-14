@@ -1,0 +1,13 @@
+start: 5
+max: 10
+min: 0
+kill-gain: 1
+death-loss: 1
+max-bonus:            # bonus spécial à énergie maximale
+  effect: strength    # id d'effet vanilla (strength, speed, resistance...)
+  amplifier: 0
+bossbar:
+  enabled: true
+  title: "&5Énergie &f{energy}&7/&f{max}"
+  color: PURPLE       # PINK BLUE RED GREEN YELLOW PURPLE WHITE
+  style: SEGMENTED_10 # SOLID SEGMENTED_6/10/12/20

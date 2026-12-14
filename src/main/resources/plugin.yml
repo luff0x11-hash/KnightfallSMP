@@ -1,0 +1,20 @@
+name: KnightfallSMP
+main: com.knightfall.smp.KnightfallPlugin
+version: 0.1.0
+api-version: '1.21'
+description: KNIGHTFALL SMP - essences, énergie, puissance
+commands:
+  knightfall:
+    aliases: [kf]
+    description: Menu principal et administration
+  essence:
+    description: Menu et informations d'essence
+  energy:
+    description: Voir son énergie
+permissions:
+  knightfall.admin: {default: op, description: Commandes administrateur}
+  knightfall.essence: {default: true, description: Essences, énergie, classement}
+  knightfall.powers: {default: true, description: Utiliser les pouvoirs}
+  knightfall.altar: {default: true, description: Utiliser les autels}
+  knightfall.event: {default: op, description: Gérer les événements}
+  knightfall.bypass: {default: op, description: Ignorer les restrictions}

@@ -1,0 +1,49 @@
+# Textes affichés dans la GUI. Clés: nom d'enum (FIRE, ICE, LIGHTNING, NATURE, SHADOW, WIND, ASTRAL, EARTH)
+FIRE:
+  description: "Maîtrise des flammes et de la chaleur."
+  passive: "Peau ardente"
+  active1: "Boule de feu"
+  active2: "Mur de flammes"
+  ultimate: "Supernova"
+ICE:
+  description: "Le froid qui fige tout."
+  passive: "Pas de givre"
+  active1: "Éclat de glace"
+  active2: "Prison glacée"
+  ultimate: "Blizzard"
+LIGHTNING:
+  description: "Vitesse et décharges."
+  passive: "Réflexes"
+  active1: "Éclair"
+  active2: "Chaîne électrique"
+  ultimate: "Tempête"
+NATURE:
+  description: "Vie, racines et poison."
+  passive: "Régénération sylvestre"
+  active1: "Lianes"
+  active2: "Spores"
+  ultimate: "Forêt vivante"
+SHADOW:
+  description: "Furtivité et obscurité."
+  passive: "Voile"
+  active1: "Pas d'ombre"
+  active2: "Cécité"
+  ultimate: "Éclipse"
+WIND:
+  description: "Mobilité et rafales."
+  passive: "Chute légère"
+  active1: "Bourrasque"
+  active2: "Élan"
+  ultimate: "Tornade"
+ASTRAL:
+  description: "Magie cosmique."
+  passive: "Lueur stellaire"
+  active1: "Comète"
+  active2: "Orbite"
+  ultimate: "Trou noir"
+EARTH:
+  description: "Solidité et force brute."
+  passive: "Peau de pierre"
+  active1: "Secousse"
+  active2: "Mur de roche"
+  ultimate: "Séisme"

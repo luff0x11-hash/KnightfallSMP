@@ -1,0 +1,11 @@
+# KNIGHTFALL SMP - configuration générale
+debug: false
+autosave-seconds: 300
+essence:
+  self-select: true      # le joueur peut choisir son essence via /essence (sinon: admin/autel)
+power:
+  per-kill: 10
+  per-death: 5
+systems:
+  powers-enabled: true
+  energy-enabled: true
